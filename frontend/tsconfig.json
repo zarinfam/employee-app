@@ -1,0 +1,1 @@
+{  "compileOnSave": false,  "compilerOptions": {    "outDir": "./dist/out-tsc",    "target": "ES2020",    "module": "ES2020",    "moduleResolution": "Node",    "experimentalDecorators": true,    "skipLibCheck": true,    "strict": true,    "forceConsistentCasingInFileNames": true,    "types": []  }}

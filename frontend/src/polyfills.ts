@@ -1,0 +1,1 @@
+// minimal polyfills placeholder (empty for modern browsers)
